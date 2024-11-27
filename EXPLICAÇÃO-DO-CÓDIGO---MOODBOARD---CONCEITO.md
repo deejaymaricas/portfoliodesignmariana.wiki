@@ -1,13 +1,12 @@
-**### CONCEITO**
+### ### **CONCEITO**
 
 Moderno, minimalista, simples, intuitivo e inspirado no tipo de layout da Apple
 
-
-### **MOODBOARD**
+### ### **MOODBOARD**
 
 image::https://i.ibb.co/wQ66KGT/moodboard-rodelas.png[MOODBOARD]
 
-### **DISSECANDO O CÓDIGO**
+### ### **DISSECANDO O CÓDIGO**
 
 
 <!DOCTYPE html> <!-- Define o tipo de documento como HTML5 -->

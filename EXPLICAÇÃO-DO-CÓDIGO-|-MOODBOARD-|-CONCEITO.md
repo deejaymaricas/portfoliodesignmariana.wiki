@@ -255,3 +255,29 @@ image: https://i.ibb.co/wQ66KGT/moodboard-rodelas.png[MOODBOARD]
     </section>
 </body>
 </html>
+
+
+
+
+CÓDIGO DAS PÁGINAS ADJACENTES
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> ------------ Tamanho do conteúdo
+    <title>Malas Cruzeiro</title> -------------- Título da guia
+    <link rel="icon" href="https://i.ibb.co/HHyx4M3/Design-sem-nome-23.png" type="image/png"> --------- Favcon
+</head>
+<body>
+    <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%;
+    padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+    border-radius: 8px; will-change: transform;">
+        <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+        src="https://www.canva.com/design/DAGXsTfVA3I/PkDMxodKOVUlRB2FYanHFg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+        </iframe>
+    </div> ---------------------- Coloca o PDF que desliza pro lado
+    <a href="https://www.canva.com/design/DAGXsTfVA3I/PkDMxodKOVUlRB2FYanHFg/view?utm_content=DAGXsTfVA3I&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">Design</a>
+</body>
+</html>

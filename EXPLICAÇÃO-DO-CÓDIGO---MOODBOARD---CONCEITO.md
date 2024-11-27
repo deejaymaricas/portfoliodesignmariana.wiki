@@ -4,7 +4,7 @@ Moderno, minimalista, simples, intuitivo e inspirado no tipo de layout da Apple
 
 ### **MOODBOARD**
 
-image::https://i.ibb.co/wQ66KGT/moodboard-rodelas.png[MOODBOARD]
+image: https://i.ibb.co/wQ66KGT/moodboard-rodelas.png[MOODBOARD]
 
 ### **DISSECANDO O CÓDIGO**
 
